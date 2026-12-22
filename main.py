@@ -36,6 +36,10 @@ def validate(text: str) -> str:
         raise ValueError("entry must not contain a link")
     if any(ord(ch) > 0x2500 for ch in text):
         raise ValueError("entry must not contain emoji")
+    if not text.endswith(".") or text.count(".") != 1:
+        raise ValueError("entry must be exactly one sentence ending in a period")
+    if "  " in text:
+        raise ValueError("entry must not contain double spaces")
     return text
 
 

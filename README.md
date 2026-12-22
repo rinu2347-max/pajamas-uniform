@@ -26,8 +26,8 @@ python3 main.py
 ```
 
 `main.py` (Python 3, standard library only) reads `entry.txt`,
-validates that it is one line of at most 120 characters with no
-hashtag, emoji or link, writes it best-effort to
+validates that it is one sentence on one line of at most 120
+characters with no hashtag, emoji or link, writes it best-effort to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` and `/output/entry.txt`, prints the
 entry to stdout, and exits 0.
 
